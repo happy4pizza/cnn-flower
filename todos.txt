@@ -1,0 +1,11 @@
+Add a way to give it an image and have it guess which class it is a part of.
+
+Unfreeze More Layers - Add more layers and see how it does.
+
+Add rotations.
+
+Add the other classes as well and investigate the consequinces of uneven classes. 
+
+Train for longer (e.g., 20–30 epochs) but use early stopping or checkpointing to prevent overfitting
+
+If classes are imbalanced (even in your subset), use weighted loss:
