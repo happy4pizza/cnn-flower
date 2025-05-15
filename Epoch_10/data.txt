@@ -1,0 +1,34 @@
+Epoch  1/10 | Train Loss 1.0485, Acc 0.399 | Val Loss 0.7963, Acc 0.825
+Epoch  2/10 | Train Loss 0.7794, Acc 0.846 | Val Loss 0.5870, Acc 0.972
+Epoch  3/10 | Train Loss 0.5942, Acc 0.979 | Val Loss 0.4390, Acc 0.979
+Epoch  4/10 | Train Loss 0.4579, Acc 0.972 | Val Loss 0.3477, Acc 0.972
+Epoch  5/10 | Train Loss 0.3791, Acc 1.000 | Val Loss 0.2905, Acc 0.979
+Epoch  6/10 | Train Loss 0.3187, Acc 1.000 | Val Loss 0.2513, Acc 0.972
+Epoch  7/10 | Train Loss 0.2760, Acc 0.958 | Val Loss 0.2228, Acc 0.979
+Epoch  8/10 | Train Loss 0.2459, Acc 0.993 | Val Loss 0.2038, Acc 0.972
+Epoch  9/10 | Train Loss 0.2180, Acc 0.986 | Val Loss 0.1873, Acc 0.972
+Epoch 10/10 | Train Loss 0.2091, Acc 0.986 | Val Loss 0.1714, Acc 0.972
+
+Validation Classification Report:
+              precision    recall  f1-score   support
+
+  wallflower       0.94      0.98      0.96        49
+  water lily       1.00      1.00      1.00        48
+  watercress       0.98      0.93      0.96        46
+
+    accuracy                           0.97       143
+   macro avg       0.97      0.97      0.97       143
+weighted avg       0.97      0.97      0.97       143
+
+
+Test Classification Report:
+              precision    recall  f1-score   support
+
+  wallflower       0.99      1.00      0.99        98
+  water lily       0.99      0.98      0.98        98
+  watercress       0.98      0.98      0.98        92
+
+    accuracy                           0.99       288
+   macro avg       0.99      0.99      0.99       288
+weighted avg       0.99      0.99      0.99       288
+
